@@ -1,0 +1,46 @@
+{
+  "customers": [
+    {
+      "id": "ad48",
+      "name": "Nguyễn Tấn Tiền",
+      "email": "tantien@gmail.com",
+      "phone": "0397011299"
+    },
+    {
+      "id": "401a",
+      "name": "Trần Anh Thư",
+      "email": "thutran@gmail.com",
+      "phone": "0869219299"
+    },
+    {
+      "id": "6577",
+      "name": "Pham Tuân",
+      "email": "tuanpham@gmail.com",
+      "phone": "0397226222"
+    },
+    {
+      "id": "911f",
+      "name": "Nguyễn Văn Bình",
+      "email": "vanbinh@gmail.com",
+      "phone": "036978456"
+    },
+    {
+      "id": "0199",
+      "name": "Bạch Thị Bằng",
+      "email": "bang@gmail.com",
+      "phone": "40949949491"
+    },
+    {
+      "id": "aadc",
+      "name": "Nguyễn Thị Kim Thương",
+      "email": "thuong@gmail.com",
+      "phone": "192321903"
+    },
+    {
+      "id": "c9cd",
+      "name": "Nguyễn Thị Kim Tính",
+      "email": "kimtinh@gmail.com",
+      "phone": "6516514656"
+    }
+  ]
+}
